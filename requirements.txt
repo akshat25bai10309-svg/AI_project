@@ -1,4 +1,2 @@
 # Significant Figures Calculator
 # This project uses only Python standard library modules.
-
-python = 3.8
